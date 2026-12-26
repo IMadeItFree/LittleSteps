@@ -1,0 +1,37 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="9dp" android:gravity="center_vertical" android:background="@drawable/panel">
+    <TextView android:id="@+id/profile" android:text="LittleSteps" android:textColor="@color/cream"
+        android:textStyle="bold" android:maxLines="1" android:ellipsize="end" android:gravity="center_vertical"
+        android:textSize="16sp" android:paddingHorizontal="9dp" android:layout_width="match_parent" android:layout_height="32dp"/>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:gravity="center_vertical">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/tile" android:layout_marginHorizontal="2dp"
+            android:gravity="center" android:id="@+id/feed_box" android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:paddingHorizontal="2dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFD4AE"
+                android:textSize="13sp" android:textStyle="bold" android:text="Feed" android:maxLines="1"/>
+            <TextView android:id="@+id/feed" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:maxLines="2" android:ellipsize="end" android:text="Add" android:gravity="center"
+                android:textSize="12sp" android:textColor="@color/cream"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/tile" android:layout_marginHorizontal="2dp"
+            android:gravity="center" android:id="@+id/diaper_box" android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:paddingHorizontal="2dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFD4AE"
+                android:textSize="13sp" android:textStyle="bold" android:text="Diaper" android:maxLines="1"/>
+            <TextView android:id="@+id/diaper" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:maxLines="2" android:ellipsize="end" android:text="Add" android:gravity="center"
+                android:textSize="12sp" android:textColor="@color/cream"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/tile" android:layout_marginHorizontal="2dp"
+            android:gravity="center" android:id="@+id/sleep_box" android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:paddingHorizontal="2dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFD4AE"
+                android:textSize="13sp" android:textStyle="bold" android:text="Sleep" android:maxLines="1"/>
+            <TextView android:id="@+id/sleep" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:maxLines="2" android:ellipsize="end" android:text="Add" android:gravity="center"
+                android:textSize="12sp" android:textColor="@color/cream"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
